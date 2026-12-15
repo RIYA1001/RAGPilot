@@ -2,6 +2,8 @@
 	"name": "ragpilot",
 	"version": "0.0.1",
 	"private": true,
+	"license": "UNLICENSED",
+	"author": "Riya Kushwaha",
 	"type": "module",
 	"imports": {
 		"#lib": "./src/lib/index.js",

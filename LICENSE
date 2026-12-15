@@ -1,0 +1,108 @@
+RAGPILOT — PROPRIETARY SOFTWARE LICENSE
+All Rights Reserved
+
+Copyright (c) 2026 Riya Kushwaha
+
+1. OWNERSHIP AND SCOPE
+
+RAGPilot (the "Software") includes the original source code, application
+components, documentation, designs, user interface assets, and other
+copyrightable materials owned by Riya Kushwaha (the "Copyright Holder")
+and distributed as part of the project.
+
+All rights in the Software are reserved by the Copyright Holder. Public
+availability of the repository does not constitute a dedication to the
+public domain, an open-source license, or a general grant of permission
+to use the Software. This notice applies only to materials for which the
+Copyright Holder has the relevant rights.
+
+2. PERMITTED ACCESS
+
+Users may access and use the official RAGPilot website and its publicly
+available functionality as intended, subject to any applicable website
+terms and laws. This permission includes incidental copies and execution
+of client-side code reasonably necessary for normal website operation,
+and use of authorized exports and outputs, subject to third-party rights.
+
+Users may view the public repository and exercise the limited rights
+provided by the applicable GitHub Terms of Service, including permitted
+forking within GitHub. These permissions do not constitute a general
+license to independently deploy, reuse, modify, or distribute the
+Software outside the scope of those terms.
+
+3. RESTRICTIONS
+
+Except as expressly permitted by this notice, applicable platform terms,
+third-party licenses, mandatory law, or prior written permission from
+the Copyright Holder, no person or organization is authorized to:
+
+(a) reproduce or copy the Software, in whole or in part;
+(b) modify, adapt, translate, or create derivative works of the Software;
+(c) redistribute, publish, sublicense, sell, rent, or commercially exploit
+    the Software or copies of it;
+(d) independently deploy, host, or operate the Software or incorporate its
+    proprietary components into another product, service, or codebase;
+(e) remove or alter copyright, ownership, or attribution notices; or
+(f) use the RAGPilot name, logos, or original branding in a manner that
+    falsely suggests ownership, sponsorship, affiliation, or endorsement.
+
+These restrictions do not prohibit activities that cannot lawfully be
+restricted, independently developed implementations that do not infringe
+protected rights, or truthful identification of the Software.
+
+4. THIRD-PARTY COMPONENTS
+
+The Software may incorporate or depend upon third-party libraries,
+frameworks, AI models, datasets, and other materials. Such materials
+remain subject to their respective licenses and ownership terms.
+Nothing in this notice removes, overrides, or restricts rights granted
+under those licenses. Applicable third-party copyright notices and
+license obligations must be preserved and respected.
+
+5. USER DATA AND OUTPUTS
+
+This notice does not transfer ownership of users' uploaded documents,
+repository contents, or other user-provided materials to the Copyright
+Holder. Users may use and export their own data and lawfully generated
+outputs through the official website, subject to applicable law,
+third-party rights, and any applicable website terms. This does not grant
+permission to reuse or redistribute the proprietary Software itself.
+
+6. ADDITIONAL PERMISSIONS
+
+Any permission to use, modify, distribute, or independently deploy the
+proprietary Software beyond the permissions expressly stated above must
+be obtained in writing from the Copyright Holder. No additional license
+is granted by implication, public availability, or access to the source
+code. Any additional permission granted is limited to its stated scope.
+
+7. DISCLAIMER OF WARRANTY
+
+To the maximum extent permitted by applicable law, the Software is
+provided "AS IS" and "AS AVAILABLE", without warranties of any kind,
+whether express or implied, including warranties of merchantability,
+fitness for a particular purpose, non-infringement, accuracy,
+reliability, security, or availability.
+
+AI-generated outputs and optimization recommendations may contain errors
+and should be reviewed before use. Users should maintain appropriate
+backups of their original data.
+
+8. LIMITATION OF LIABILITY
+
+To the maximum extent permitted by applicable law, the Copyright Holder
+shall not be liable for indirect, incidental, special, consequential,
+or punitive damages, or loss of data, profits, or business opportunity,
+arising from access to or use of the Software. Nothing in this notice
+excludes liability or remedies that cannot lawfully be excluded.
+
+9. RESERVATION AND ENFORCEMENT OF RIGHTS
+
+All rights not expressly granted are reserved. The Copyright Holder may
+seek remedies available under applicable law for infringement or other
+unauthorized use of the Software. If any provision of this notice is
+held unenforceable, the remaining provisions shall continue to apply to
+the extent permitted by law.
+
+RAGPilot is proprietary software. Public source visibility does not
+constitute an open-source license.

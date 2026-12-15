@@ -165,6 +165,25 @@ Planned deployment infrastructure:
 
 The initial deployment targets free-tier infrastructure.
 
+
 ## License
 
-To be determined.
+Copyright © 2026 Riya Kushwaha. All Rights Reserved.
+
+RAGPilot is proprietary software. The source code is publicly
+visible for transparency, evaluation, and demonstration purposes.
+
+Public availability does not constitute an open-source license
+or grant general permission to copy, modify, redistribute,
+independently deploy, or commercially exploit the software.
+
+Users are permitted to access and use the official RAGPilot
+web application and exercise applicable GitHub platform rights.
+
+Third-party libraries, frameworks, and AI models remain
+subject to their respective licenses.
+
+For additional permissions, prior written authorization
+from the copyright holder is required.
+
+See the [LICENSE](LICENSE) file for complete terms.
