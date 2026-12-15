@@ -1,0 +1,41 @@
+# Project structure
+
+Each directory is a planned responsibility, not an implemented feature. Route groups `(app)` do not affect URLs. Add `+page.svelte`, `+layout.svelte` and `+server.ts` only as features are implemented.
+
+- `src/lib/components/` — Shared UI, layout, accessible forms and charts.
+- `src/lib/ai/` — Browser-only lazy model loading, capability checks and inference adapters.
+- `src/lib/embeddings/` — Embedding generation, batching, normalization and model revision tracking.
+- `src/lib/agents/` — LangGraph browser workflow, bounded retries, tool registry and checkpoint state.
+- `src/lib/rag/` — Chunking, retrieval, context construction, grounded answers and citations.
+- `src/lib/vector-db/` — Orama schemas, hybrid search, serialization and workspace-scoped indexes.
+- `src/lib/parsers/` — PDF, DOCX, CSV, XLSX, TXT, JSON, Markdown and source-code parsing.
+- `src/lib/optimizer/` — SHA-256 duplicate checks, chunk deduplication, candidate configurations and rollback.
+- `src/lib/storage/` — IndexedDB / OPFS, workspace ownership, retention, backups and deletion.
+- `src/lib/benchmarks/` — Baseline/candidate runs, metrics, held-out evaluation and reports.
+- `src/lib/workers/` — Dedicated Web Workers for parsing, embeddings and search; keep UI responsive.
+- `src/lib/github/` — Client-side repository import and source metadata; never embed server secrets.
+- `src/lib/exports/` — ZIP, CSV, JSON exports and workspace portability.
+- `src/lib/stores/` — UI state and active workspace; no secret storage.
+- `src/lib/types/` — Shared domain types and schemas.
+- `src/lib/server/auth/` — OAuth callbacks, JWT verification, sessions and CSRF checks.
+- `src/lib/server/db/` — D1 queries and ownership checks.
+- `src/lib/server/github/` — Server-side GitHub App authorization and bounded read-only API access.
+- `src/routes/(app)/dashboard/` — Overview and workspace status.
+- `src/routes/(app)/data-sources/` — File uploads and repository imports.
+- `src/routes/(app)/knowledge-base/` — Documents, duplicates and index management.
+- `src/routes/(app)/search/` — Semantic search and grounded answers.
+- `src/routes/(app)/optimizer/` — Review and execute optimization plans.
+- `src/routes/(app)/benchmarks/` — Real measured results and comparisons.
+- `src/routes/(app)/exports/` — Download optimized files, reports and backups.
+- `src/routes/(app)/demo/` — Integrated guest demo using the production engine on sample data.
+- `src/routes/(app)/developer/` — RAG configurations, index exports and agent logs.
+- `src/routes/(app)/settings/` — Storage controls, model management and account settings.
+- `src/routes/auth/` — Sign-in, OAuth callbacks and logout.
+- `src/routes/api/workspaces/` — Account/workspace metadata endpoints.
+- `src/routes/api/github/` — Authorized GitHub import endpoints.
+- `static/sample-data/` — Synthetic enterprise fixture files; no real personal data.
+- `tests/unit/` — Vitest unit tests.
+- `tests/e2e/` — Playwright end-to-end and account switching tests.
+- `tests/fixtures/` — Small benchmark data and expected source IDs.
+- `migrations/` — D1 SQL migrations (account metadata only).
+- `.github/workflows/` — Future CI workflow files.
