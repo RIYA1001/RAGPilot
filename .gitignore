@@ -1,26 +1,61 @@
-node_modules
+# Dependencies
+node_modules/
 
-# Output
-.output
-.vercel
-.netlify
-.wrangler
-.cloudflare
-/.svelte-kit
-/build
+# SvelteKit, Vite and deployment output
+.svelte-kit/
+.output/
+/build/
+/dist/
+.vercel/
+.netlify/
+.wrangler/
+.cloudflare/
+.vite/
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+*.tsbuildinfo
 
-# OS
-.DS_Store
-Thumbs.db
-
-# Env
+# Environment variables and local credentials
 .env
 .env.*
 !.env.example
-!.env.test
+!.env.*.example
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+*.pem
+*.key
+*.p12
+*.pfx
 
-# Vite
-vite.config.js.timestamp-*
-vite.config.ts.timestamp-*
-# Playwright
-test-results
+# AI model artifacts (download at runtime)
+/model-cache/
+/downloaded-models/
+*.onnx
+*.onnx_data
+*.gguf
+*.safetensors
+
+# Private local data and raw evidence
+/evidence-private/
+/codex-logs/
+/local-data/
+/workspace-data/
+
+# Testing and coverage
+/test-results/
+/playwright-report/
+/playwright/.cache/
+/playwright/.auth/
+/coverage/
+
+# Logs and temporary files
+*.log
+npm-debug.log*
+*.tmp
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
